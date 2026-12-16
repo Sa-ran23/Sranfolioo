@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-royal: #6D28D9;
+  --color-royal-light: #7C3AED;
+  --color-royal-deep: #5B21B6;
+  --color-sky-anime: #0EA5E9;
+  --color-sky-soft: #38BDF8;
+  --color-sky-mist: #E0F2FE;
+  --color-lavender: #EDE9FE;
+  --color-lavender-soft: #F5F3FF;
+  --color-sakura: #F472B6;
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+    font-family: var(--font-sans);
+    color: #0F172A;
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom subtle sky & royal purple atmospheric utilities */
+.sky-hero-bg {
+  background:
+    radial-gradient(ellipse 80% 60% at 15% 10%, rgba(14, 165, 233, 0.14), transparent 65%),
+    radial-gradient(ellipse 70% 55% at 88% 15%, rgba(109, 40, 217, 0.12), transparent 60%),
+    linear-gradient(180deg, #F0F9FF 0%, #F7F5FF 48%, #FFFFFF 100%);
+}
+
+.lavender-section-bg {
+  background:
+    radial-gradient(ellipse 75% 50% at 80% 10%, rgba(14, 165, 233, 0.08), transparent 60%),
+    linear-gradient(180deg, #FFFFFF 0%, #F8F6FF 45%, #F0F9FF 100%);
+}
+
+.royal-sky-text {
+  background: linear-gradient(120deg, #5B21B6 0%, #7C3AED 45%, #0EA5E9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.royal-sky-bg {
+  background: linear-gradient(125deg, #6D28D9 0%, #7C3AED 45%, #0EA5E9 100%);
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(-8px) translateX(6px);
+  }
+}
+
+@keyframes driftPetal {
+  0% {
+    transform: translate3d(0, -10%, 0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.75;
+  }
+  85% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translate3d(90px, 110vh, 0) rotate(320deg);
+    opacity: 0;
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 7s ease-in-out infinite;
+}
+
+.animate-petal {
+  animation: driftPetal var(--petal-duration, 16s) linear infinite;
+  animation-delay: var(--petal-delay, 0s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-petal {
+    animation: none !important;
+  }
+}
