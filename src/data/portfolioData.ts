@@ -2,6 +2,7 @@ import jetbiteImg from '../assets/images/jetbite.jpg';
 import weatherImg from '../assets/images/weather.jpg';
 import calculatorImg from '../assets/images/calculator.jpg';
 import profileImg from '../assets/images/profile.png';
+import flickoraImg from '../assets/images/flickoraImg.jpg';
 
 export type SkillCategory =
   | 'All'
