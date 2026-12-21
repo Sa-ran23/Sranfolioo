@@ -261,6 +261,26 @@ export const PROJECTS: ProjectItem[] = [
     stack: ['PHP', 'JavaScript', 'jQuery', 'SQL', 'Bootstrap', 'HTML', 'CSS'],
   },
   {
+    id: 'Flickora',
+    title: 'Flickora – Entertainment Discovery Platform',
+    subtitle: 'Discover Movies, Anime, TV Series & Asian Dramas',
+    date: '2026',
+    category: 'React & Frontend',
+    image: flickoraImg,
+    description:
+      'A modern, responsive entertainment discovery platform for exploring movies, anime, TV series, K-Dramas, C-Dramas and J-Dramas. Powered by TMDB and Jikan APIs, Flickora delivers real-time entertainment data, dynamic details pages and a seamless cinematic browsing experience.',
+    highlights: [
+      'Integrated TMDB and Jikan REST APIs to fetch trending, upcoming, ongoing and top-rated entertainment content.',
+      'Implemented dynamic details pages, category filtering, sorting, pagination and debounced search.',
+      'Developed a persistent watchlist using React Context API and localStorage.',
+      'Designed a responsive cinematic interface with animated hero sliders, Shimmer UI and smooth transitions.',
+      'Implemented API caching, error handling and reusable React components for improved performance.',
+    ],
+    stack: ['React.js','Tailwind CSS','JavaScript','React Router','Context API','TMDB API','Jikan API'],
+    liveUrl: 'https://flickora-psi.vercel.app',
+    githubUrl: 'https://github.com/Sa-ran23/Flickora',
+  },
+  {
     id: 'weather-app',
     title: 'Weather Forecast Web App',
     subtitle: 'Live OpenWeatherMap Telemetry Dashboard',
